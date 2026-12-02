@@ -296,50 +296,50 @@ const PILLARS_SPIRITUAL_COPY = {
 const EXTRA_FREEDOM_FAQS: Record<'es' | 'en' | 'pt' | 'fr', FaqItem[]> = {
   es: [
     {
-      q: '¿Qué es «Pacto de Libertad» y qué batallas ocultas aborda?',
-      verse: '1 Corintios 10:13 · Proverbios 4:23 — «Sobre toda cosa guardada, guarda tu corazón»',
-      a: 'Es un espacio discreto, silencioso y libre de culpa diseñado para las luchas íntimas que rara vez se hablan en voz alta: Pureza Visual y Sexual (pornografía), Lealtad e Integridad del Corazón (frenar chats secretos, vínculos emocionales ocultos o tentación de infidelidad), Ruido Digital, Calma Nocturna e Insomnio, y Mansedumbre antes de la Ira. Incluye un protocolo de acción inmediata de 3 pasos, rutas guiadas de 7 días y registro de consistencia sin culpa.',
+      q: '¿Qué es «Pacto de Libertad» y cómo se organizan sus 17 rutas de 21 días?',
+      verse: '1 Corintios 10:13 · Gálatas 5:1 — «A libertad nos libertó Cristo; estad, pues, firmes»',
+      a: 'Es el espacio discreto y libre de culpa de God Got You para caminar rutas guiadas de 21 días en 5 categorías equilibradas: Pureza e Integridad, Hogar y Familia (incluyendo Postparto para madre, padre y alianza, y Crianza), Cadenas y Escapes, Identidad y Duelo, y Paz y Dominio Interior. Combina protocolo inmediato de 3 pasos, oración, ayuno práctico y preguntas de espejo.',
     },
     {
       q: '¿Cómo funciona el Aliado de Pacto (1 a 1) sin vigilancia invasiva?',
-      verse: 'Gálatas 6:2 · Eclesiastés 4:9-10 — «Mejores son dos que uno... porque si cayeren, el uno levantará a su compañero»',
-      a: 'A diferencia de aplicaciones costosas que toman capturas de tu pantalla o instalan agentes espía, God Got You parte de la gracia y la confianza: vinculas a un amigo o mentor mediante un alias anónimo y un código temporal de 24 horas. Nadie lee tus notas ni ve tu pantalla; solo puedes enviar un aviso silencioso de oración cuando atraviesas un momento difícil y desvincular el pacto en un toque.',
+      verse: 'Gálatas 6:2 · Eclesiastés 4:9-10 — «Dos son mejores que uno... si caen, el uno levanta al otro»',
+      a: 'A diferencia de apps que toman capturas de pantalla o espían el dispositivo, God Got You se basa en la gracia y la confianza: vinculas a una persona de confianza mediante alias y código temporal, sin exponer tus notas privadas, con opción de pedir oración silenciosa y desvincular cuando lo necesites.',
     },
   ],
   en: [
     {
-      q: 'What is «Freedom Pact» and which hidden battles does it address?',
-      verse: '1 Corinthians 10:13 · Proverbs 4:23 — “Above all else, guard your heart”',
-      a: 'It is a discreet, quiet, shame-free sanctuary built for the hidden struggles rarely discussed aloud: Visual & Sexual Purity (pornography), Heart Loyalty & Marriage Integrity (stopping secret chats, hidden emotional bonds, or infidelity temptation), Digital Noise, Night Calm, and Meekness Before Anger. It includes a 3-step immediate action protocol, 7-day guided paths, and shame-free consistency tracking.',
+      q: 'What is «Freedom Pact» and how are its 17 21-day routes organized?',
+      verse: '1 Corinthians 10:13 · Galatians 5:1 — “It is for freedom that Christ has set us free”',
+      a: 'It is God Got You’s discreet, shame-free space for 21-day guided routes across 5 balanced categories: Purity & Integrity, Home & Family (including Postpartum for mother, father, and covenant, plus Parenting), Chains & Escapes, Identity & Grief, and Peace & Self-Control. It pairs a 3-step immediate protocol with prayer, practical fasts, and reflection prompts.',
     },
     {
       q: 'How does the 1-on-1 Pact Ally work without invasive surveillance?',
       verse: 'Galatians 6:2 · Ecclesiastes 4:9-10 — “Two are better than one... if either falls, one can help the other up”',
-      a: 'Unlike costly apps that take screenshots of your phone or install monitoring agents, God Got You is rooted in trust and grace: you link a trusted friend or mentor using anonymous aliases and a 24-hour invite code. Nobody reads your private notes or spies on your screen—you simply send a silent prayer notice when facing a tough moment and can unlink anytime.',
+      a: 'Unlike apps that capture screenshots or monitor your screen, God Got You is built on trust and grace: you link a trusted person using aliases and a temporary invite code without exposing private notes, send quiet prayer requests when needed, and unlink anytime.',
     },
   ],
   pt: [
     {
-      q: 'O que é o «Pacto de Liberdade» e quais batalhas ocultas ele aborda?',
-      verse: '1 Coríntios 10:13 · Provérbios 4:23 — «Sobre tudo o que se deve guardar, guarda o teu coração»',
-      a: 'É um espaço discreto, silencioso e livre de culpa criado para lutas íntimas raramente faladas em voz alta: Pureza Visual e Sexual (pornografia), Lealdade e Integridade do Coração (frear conversas secretas, vínculos emocionais ocultos ou tentação de infidelidade), Ruído Digital, Calma Noturna e Mansidão antes da Ira. Inclui protocolo de ação imediata em 3 passos, trilhas de 7 dias e consistência sem culpa.',
+      q: 'O que é o «Pacto de Liberdade» e como suas 17 trilhas de 21 dias são organizadas?',
+      verse: '1 Coríntios 10:13 · Gálatas 5:1 — «Foi para a liberdade que Cristo nos libertou»',
+      a: 'É o espaço discreto e livre de culpa do God Got You para trilhas guiadas de 21 dias em 5 categorias equilibradas: Pureza e Integridade, Lar e Família (incluindo Pós-Parto para mãe, pai e aliança, e Criação), Cadeias e Escapes, Identidade e Luto, e Paz e Domínio Interior. Une protocolo imediato de 3 passos, oração e reflexão.',
     },
     {
       q: 'Como funciona o Aliado de Pacto (1 a 1) sem vigilância invasiva?',
-      verse: 'Gálatas 6:2 · Eclesiastes 4:9-10 — «Melhor é serem dois do que um... se um cair, o outro levanta o seu companheiro»',
-      a: 'Diferente de aplicativos caros que tiram capturas da sua tela, o God Got You parte da confiança e da graça: você vincula um amigo ou mentor usando apelidos anônimos e um código temporário de 24h. Ninguém lê suas notas nem espiona seu celular; você apenas envia um aviso silencioso de oração quando precisa de cobertura.',
+      verse: 'Gálatas 6:2 · Eclesiastes 4:9-10 — «Melhor são dois do que um... se um cair, o outro levanta»',
+      a: 'Ao contrário de apps que tiram prints da tela ou monitoram o aparelho, o God Got You parte da graça e da confiança: você conecta alguém de confiança por apelido e código temporário sem expor notas privadas, pede oração silenciosa e pode desvincular quando quiser.',
     },
   ],
   fr: [
     {
-      q: 'Qu’est-ce que le « Pacte de Liberté » et quels combats cachés aborde-t-il ?',
-      verse: '1 Corinthiens 10:13 · Proverbes 4:23 — « Garde ton cœur plus que toute autre chose »',
-      a: 'C’est un espace discret, silencieux et sans culpabilité conçu pour les batailles intérieures dont on ose rarement parler : Pureté Visuelle et Sexuelle (pornographie), Loyauté et Intégrité du Cœur (freiner les discussions secrètes, liens émotionnels cachés ou tentations d’infidélité), Bruit Numérique, Calme Nocturne et Douceur avant la Colère. Il comprend un protocole d’action immédiate en 3 étapes et des parcours de 7 jours.',
+      q: 'Qu’est-ce que le « Pacte de Liberté » et comment ses 17 parcours de 21 jours sont-ils structurés ?',
+      verse: '1 Corinthiens 10:13 · Galates 5:1 — « C’est pour la liberté que Christ nous a affranchis »',
+      a: 'C’est l’espace discret et sans culpabilité de God Got You pour suivre des parcours de 21 jours répartis en 5 catégories équilibrées : Pureté et Intégrité, Foyer et Famille (dont Post-Partum pour mère, père et alliance, et Parentalité), Chaînes et Échappatoires, Identité et Deuil, et Paix et Maîtrise Intérieure.',
     },
     {
       q: 'Comment fonctionne l’Allié de Pacte (1 à 1) sans surveillance intrusive ?',
-      verse: 'Galates 6:2 · Ecclésiaste 4:9-10 — « Deux valent mieux qu’un... car s’ils tombent, l’un relève son compagnon »',
-      a: 'Contrairement aux applications coûteuses qui font des captures d’écran de votre téléphone, God Got You repose sur la confiance et la grâce : vous reliez un ami ou mentor via des alias anonymes et un code de 24h. Personne ne lit vos notes ni n’espionne votre écran : vous envoyez simplement une demande silencieuse de prière en cas de combat.',
+      verse: 'Galates 6:2 · Ecclésiaste 4:9-10 — « Deux valent mieux qu’un... si l’un tombe, l’autre le relève »',
+      a: 'Contrairement aux applications qui prennent des captures d’écran ou surveillent l’appareil, God Got You repose sur la grâce et la confiance : vous reliez un proche via alias et code temporaire sans exposer vos notes privées, demandez une prière discrète et pouvez vous dissocier à tout moment.',
     },
   ],
 };

@@ -103,70 +103,100 @@
     "f3Desc": "Tus desahogos y oraciones jamás salen de tu teléfono ni se guardan en servidores externos. Es un secreto entre Dios y tú."
   },
   "faq": {
-    "badge": "Transparencia y Fundamento Doctrinal",
-    "title": "Preguntas Honestas y Respuestas Bíblicas",
-    "subtitle": "Conoce el propósito pastoral que rige cada rincón de God Got You y por qué no reemplaza tu fe física ni tu iglesia local.",
-    "foundationLabel": "Fundamento:",
+    "badge": "Preguntas Frecuentes",
+    "title": "Claridad, Gracia y Propósito",
+    "subtitle": "Respuestas directas sobre cómo funciona God Got You, el Pacto de Libertad y nuestro compromiso contigo.",
+    "foundationLabel": "Fundamento bíblico:",
     "items": [
       {
-        "q": "¿La Inteligencia Artificial no es peligrosa o del diablo? ¿No viene a destruirnos?",
-        "verse": "2 Timoteo 1:7 · «Porque no nos ha dado Dios espíritu de cobardía, sino de poder, de amor y de dominio propio.»",
-        "a": "Ese libreto es viejo en la historia de la fe: cuando Gutenberg inventó la imprenta, muchos líderes dijeron que mecanizar las letras despojaría de santidad las Escrituras; sin embargo, Dios usó la imprenta para poner la Biblia en manos de todo el pueblo. Cuando nació la radio, dijeron que era el 'príncipe del aire', y hoy lleva el Evangelio a naciones cerradas. La IA es cálculo y procesamiento: no tiene alma ni conciencia. En manos perversas se usa para el engaño, pero en manos de hombres y mujeres de Dios es una herramienta redimida para consolar a miles con la verdad bíblica en segundos."
+        "q": "¿La IA es mala o reemplaza a Dios?",
+        "verse": "2 Timoteo 1:7",
+        "a": "La IA es solo una herramienta técnica: ni tiene alma ni sustituye a Dios. Bien usada, ayuda a ordenar Escritura, oración y reflexión diaria sin tomar el lugar del Espíritu Santo ni de tu conciencia."
       },
       {
-        "q": "¿Por qué usar un celular y algoritmos si la tecnología daña tanto los hogares?",
-        "verse": "Mateo 15:19 · «Porque del corazón salen los malos pensamientos, los homicidios, los adulterios...»",
-        "a": "Un bloque de silicio, aluminio y vidrio de seis pulgadas no peca; peca la mano que lo sostiene y el ojo que lo mira. La tecnología no corrompe por sí misma: solo amplifica lo que ya reside en el corazón humano. Mientras la industria de los vicios y la pornografía usa pantallas y algoritmos las 24 horas para secuestrar mentes y romper familias, God Got You levanta una contraofensiva: toma esa misma pantalla y la convierte en un altar de quietud para recordar que Dios tiene el control."
+        "q": "¿God Got You reemplaza mi iglesia local o mi pastor?",
+        "verse": "Hebreos 10:24-25",
+        "a": "No. Esta plataforma acompaña tu día a día entre semana, pero nunca reemplaza la comunión presencial, los sacramentos o el cuidado pastoral de una iglesia local sana."
       },
       {
-        "q": "¿Esto intenta reemplazar la lectura de la Biblia física?",
-        "verse": "Mateo 4:4 · «No solo de pan vivirá el hombre, sino de toda palabra que sale de la boca de Dios.»",
-        "a": "Jamás. La Biblia física es el alimento diario indispensable; God Got You es el botiquín de primeros auxilios en medio del tráfico, una crisis nocturna o un ataque de pánico laboral. Nadie vive solo de botiquines, pero en una emergencia te salvan la vida y te recuerdan volver a la Fuente."
+        "q": "¿Es una app solo para cristianos convertidos o también para quien busca?",
+        "verse": "Juan 3:16",
+        "a": "Está abierta tanto a creyentes que desean caminar con firmeza como a personas que buscan paz, sentido o respuestas honestas sin juicios ni presión."
       },
       {
-        "q": "¿Esto no fomenta que la gente deje de congregarse en su iglesia local?",
-        "verse": "Lucas 15:4 · «¿Qué hombre de vosotros, teniendo cien ovejas, si pierde una de ellas, no va tras la que se perdió...?»",
-        "a": "Al contrario: prepara corazones para volver. Quien está paralizado por la culpa, la depresión o el aislamiento rara vez pisa un templo un domingo. Nuestra app lo encuentra en su dolor, le recuerda la gracia y restaura su mente para buscar comunidad sana. Somos la puerta de entrada, no el destino final."
+        "q": "¿Cómo se aborda el postparto para la madre, el padre y la pareja?",
+        "verse": "Eclesiastés 4:9-10",
+        "a": "La ruta de Postparto distingue el impacto físico y emocional de la madre, el acompañamiento y sostén del padre, y el cuidado de la alianza conyugal cuando el sueño es corto."
       },
       {
-        "q": "¿Cómo puede una aplicación dar consuelo espiritual genuino? ¿No es algo frío?",
-        "verse": "Romanos 10:17 · «Así que la fe es por el oír, y el oír, por la palabra de Dios.»",
-        "a": "La tecnología no crea la paz; la paz proviene del Espíritu a través de la Palabra viva. La app es únicamente el mensajero que entrega la porción bíblica precisa en el instante en que tu mente está abrumada (2 Corintios 10:5). Si Dios usó cartas de papiro en el primer siglo, hoy usa la pantalla que tienes en tus manos."
+        "q": "¿Cómo ayuda la ruta de Crianza sin caer en gritos ni culpa?",
+        "verse": "Efesios 6:4",
+        "a": "Propone límites firmes y claros combinados con mansedumbre, escucha real y humildad para pedir perdón cuando fallamos en casa."
       },
       {
-        "q": "¿No es esto 'cristianismo a la carta' o versículos fuera de contexto?",
-        "verse": "Efesios 6:17 · «Y tomad el yelmo de la salvación, y la espada del Espíritu, que es la palabra de Dios.»",
-        "a": "No entregamos frases motivacionales huecas. Entregamos anclas bíblicas frente al dolor real. Cuando Jesús fue tentado en el desierto, citó versículos específicos como una espada para ese instante crítico. Eso hace God Got You: entrega una verdad bíblica exacta para anclarte en el momento de aflicción."
+        "q": "¿Cómo acompaña la ruta de Duelo cuando hay una pérdida reciente?",
+        "verse": "Salmos 34:18",
+        "a": "Honra el dolor real sin apurarlo ni fingir fortaleza, dando espacio al lamento honesto, a la memoria agradecida y al consuelo de Dios."
       },
       {
-        "q": "Yo no soy cristiano. ¿Esto busca convertirme a la fuerza?",
-        "verse": "Mateo 11:28 · «Venid a mí todos los que estáis trabajados y cargados, y yo os haré descansar.»",
-        "a": "Aquí no te juzgamos ni te imponemos doctrinas. God Got You es un refugio confidencial para descargar pensamientos abrumadores y recibir promesas universales de paz, descanso y esperanza milenaria. Pruébalo con total libertad."
+        "q": "¿Qué pasa con mis reflexiones, oraciones y datos personales?",
+        "verse": "Proverbios 4:23",
+        "a": "Tu vida interior merece respeto y discreción: tus registros y consultas se tratan con cuidado de privacidad y nunca se venden ni se exponen públicamente."
       },
       {
-        "q": "Ya existen YouVersion y Glorify. ¿Cuál es la diferencia?",
-        "verse": "Salmos 46:1 · «Dios es nuestro amparo y fortaleza, nuestro pronto auxilio en las tribulaciones.»",
-        "a": "YouVersion es una biblioteca extraordinaria de lectura; Glorify es una rutina devocional diaria. God Got You es reactivo a la aflicción inmediata: no entras a cumplir un plan de 30 días, entras en el segundo exacto en que sientes agobio para recibir auxilio inmediato y recuperar la calma."
+        "q": "¿Cómo funcionan los planes y la garantía de reembolso de 14 días?",
+        "verse": "Proverbios 16:9",
+        "a": "Puedes explorar la propuesta con claridad antes de suscribirte y cuentas con política de reembolso de 14 días conforme a los términos publicados en la plataforma."
       },
       {
-        "q": "¿Es seguro desahogarme ahí? ¿Qué hacen con mis datos?",
-        "verse": "Proverbios 11:13 · «El que anda en chismes descubre el secreto; mas el de espíritu fiel lo guarda todo.»",
-        "a": "Tu momento de desahogo es sagrado. No vendemos datos a anunciantes, no rastreamos tu intimidad ni mostramos publicidad invasiva. Todo se procesa de forma confidencial y vive exclusivamente en la memoria local de tu dispositivo."
+        "q": "¿Funciona en español, inglés, portugués y francés?",
+        "verse": "Apocalipsis 7:9",
+        "a": "Sí, la experiencia está pensada en cuatro idiomas (ES, EN, PT y FR) para acompañar a personas y familias en distintos países y contextos."
       },
       {
-        "q": "¿Van a cobrar por la Palabra de Dios? ¿Por qué existe una opción de pago?",
-        "verse": "Proverbios 14:23 · «En toda labor hay fruto...» | 1 Tesalonicenses 2:9",
-        "a": "La Palabra de Dios es y siempre será libre: cualquier persona puede acceder de forma gratuita. Sostener servidores de alta velocidad, inteligencia artificial y código seguro cuesta dinero real. Si los creadores de vicios no tienen vergüenza de cobrar por destruir al hombre, los creyentes no debemos tener complejo en sostener dignamente herramientas que traen sanidad y paz."
+        "q": "¿Puedo pausar o cancelar mi suscripción cuando lo necesite?",
+        "verse": "Mateo 11:28-30",
+        "a": "Sí, tienes control sobre tu suscripción desde tu cuenta o canal de soporte sin ataduras ocultas."
       },
       {
-        "q": "Para la ansiedad es mejor ir al psicólogo, no a una app.",
-        "verse": "1 Tesalonicenses 5:23 · «Y el mismo Dios de paz os santifique por completo; y todo vuestro ser, espíritu, alma y cuerpo, sea guardado...»",
-        "a": "Valoramos y recomendamos la ayuda médica y psicológica profesional. Sin embargo, el ser humano es mente, cuerpo y espíritu. Mientras la terapia atiende la salud cognitiva y conductual, la Palabra de Dios sana la dimensión espiritual y el descanso del alma. Son disciplinas profundamente complementarias."
+        "q": "¿Sirve para momentos de ansiedad, insomnio o pensamientos acelerados?",
+        "verse": "Filipenses 4:6-7",
+        "a": "Ofrece rutas y ejercicios breves para bajar el ritmo mental, anclar la atención en promesas bíblicas y entregar cargas en oración."
       },
       {
-        "q": "¿Por qué no están disponibles en la App Store ni en Google Play Store?",
-        "verse": "1 Corintios 9:19 · «Por lo cual, siendo libre de todos, me he hecho siervo de todos para ganar a mayor número.»",
-        "a": "Elegimos operar como una Aplicación Web Progresiva (PWA) de acceso directo por tres convicciones esenciales: Primero, accesibilidad sin barreras: cualquier persona con un navegador web en iPhone, Android o computador puede abrir el santuario al instante, sin descargas pesadas ni depender del espacio de almacenamiento de su teléfono. Segundo, cero sobrecostos: las tiendas tradicionales retienen comisiones de hasta el 30% en pagos e imponen fricciones artificiales que encarecen el sostenimiento de plataformas independientes. Tercero, libertad y soberanía técnica: al no depender de filtros arbitrarios de corporaciones tecnológicas, garantizamos que la Palabra de Dios y el acceso a este refugio permanezcan siempre disponibles, directos y protegidos en la intimidad de tu propio dispositivo."
+        "q": "¿Cómo se trabaja la ira, el resentimiento o la dureza del corazón?",
+        "verse": "Santiago 1:19-20",
+        "a": "Invita a hacer pausa antes de reaccionar, identificar el detonante real y cultivar mansedumbre y perdón genuino."
+      },
+      {
+        "q": "¿Qué pasa si un día fallo o me atraso en mi ruta de 21 días?",
+        "verse": "Lamentaciones 3:22-23",
+        "a": "No hay castigo ni reinicio punitivo: la gracia permite retomar el día donde quedaste y seguir avanzando con constancia real."
+      },
+      {
+        "q": "¿Es una herramienta de consejería clínica o emergencia médica?",
+        "verse": "Proverbios 11:14",
+        "a": "No sustituye atención médica, psicológica ni servicios de emergencia; ante crisis graves o riesgos de salud, siempre busca ayuda profesional inmediata."
+      },
+      {
+        "q": "¿Cómo se eligen los pasajes bíblicos de cada jornada?",
+        "verse": "2 Timoteo 3:16",
+        "a": "Cada jornada conecta el tema humano concreto con pasajes bíblicos relevantes para sostener la fe en situaciones reales de la vida."
+      },
+      {
+        "q": "¿Puedo usar la app en celular y computadora?",
+        "verse": "Colosenses 3:17",
+        "a": "Sí, es una aplicación web diseñada para adaptarse con fluidez tanto a teléfonos móviles como a pantallas de escritorio."
+      },
+      {
+        "q": "¿Cómo puedo contactar al equipo de God Got You si tengo dudas o soporte?",
+        "verse": "Proverbios 15:22",
+        "a": "Puedes escribirnos a través de los canales oficiales de contacto y soporte indicados en el sitio y dentro de la plataforma."
+      },
+      {
+        "q": "¿Por qué God Got You existe como proyecto de Maasé S.A.S.?",
+        "verse": "1 Corintios 10:31",
+        "a": "Nace con el propósito de poner tecnología útil, sobria y respetuosa al servicio de la paz interior, la familia y el caminar diario con Dios."
       }
     ]
   },
