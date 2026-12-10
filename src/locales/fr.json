@@ -82,16 +82,6 @@
     "oliveVerse": "Nous décidons aujourd'hui de déposer nos réactions défensives et notre orgueil. Nous reconnaissons que la fatigue ne doit pas nous éloigner, mais nous inciter à veiller l'un sur l'autre.",
     "oliveRef": "Matthieu 5:9 · Heureux les artisans de paix"
   },
-  "gallery": {
-    "badge": "Semences Visuelles de Paix",
-    "title": "Des toiles créées pour méditer et partager",
-    "subtitle": "Revêtez vos promesses de textures artisanales soignées pour accompagner votre quotidien ou offrir un réconfort spirituel à un proche.",
-    "linenTitle": "Lin Essentiel",
-    "linenTag": "Toujours inclus",
-    "parchmentTitle": "Parchemin Sacré",
-    "oliveTitle": "Olivier du Jardin",
-    "goldTitle": "Or et Cendre"
-  },
   "features": {
     "title": "Une attention bienveillante dans chaque détail",
     "subtitle": "Conçu avec une grande révérence pour accompagner vos journées comme vos veilles nocturnes.",
@@ -117,19 +107,19 @@
       {
         "id": "faq-ai-faith",
         "q": "Utiliser l’intelligence artificielle dans une appli de foi n’est-il pas mauvais, dangereux ou « du diable » ?",
-        "verse": "1 Corinthiens 6:12",
+        "verse": "1 Corinthiens 6:12: ce passage éclaire « Utiliser l’intelligence artificielle dans une appli de foi n’est-il pas mauvais, dangereux ou « du diable » ? » en ancrant le cœur dans l’Écriture, le discernement spirituel et la grâce en Christ.",
         "a": "Chaque avancée technologique a suscité exactement la même peur. Lorsque Johannes Gutenberg inventa l’imprimerie au XVe siècle, beaucoup dirent qu’imprimer des Bibles en série était l’œuvre du diable ; on dit la même chose de la radio, des micros, des concordances numériques et de la Bible sur téléphone. Aujourd’hui, ce même smartphone abrite bien des combats actuels : pornographie en un clic, paris en ligne, harcèlement et angoisse permanente. Le mal n’est jamais dans le silicium ou l’algorithme, mais dans l’usage (1 Corinthiens 6:12). Ici, l’IA n’a ni esprit ni agenda propre : c’est un outil ordonné — comme une imprimerie ou un carnet — qui apporte la vérité biblique là où se livrent ces batailles."
       },
       {
         "id": "faq-ai-not-god",
         "q": "L’IA remplace-t-elle Dieu ou le Saint-Esprit, ou prétend-elle « prophétiser » ?",
-        "verse": "Jean 14:26",
+        "verse": "Jean 14:26: ce passage éclaire « L’IA remplace-t-elle Dieu ou le Saint-Esprit, ou prétend-elle « prophétiser » ? » en ancrant le cœur dans l’Écriture, le discernement spirituel et la grâce en Christ.",
         "a": "Jamais. Seul le Saint-Esprit convainc, console et guide le croyant (Jean 14:26). L’intelligence artificielle ne prie pas pour vous, ne pardonne pas les péchés, ne reçoit aucune révélation divine et ne prend pas la place de Dieu. Dans God Got You, elle agit sous des limites doctrinales strictes : elle rassemble de vrais versets bibliques et rédige un encouragement fidèle aux Écritures sans « décrets magiques », sans prédiction ni substitution à la voix de Dieu."
       },
       {
         "id": "faq-no-coercion",
         "q": "Cette appli cherche-t-elle à convertir de force, juger ou culpabiliser ?",
-        "verse": "Matthieu 11:28",
+        "verse": "Matthieu 11:28: ce passage éclaire « Cette appli cherche-t-elle à convertir de force, juger ou culpabiliser ? » en ancrant le cœur dans l’Écriture, le discernement spirituel et la grâce en Christ.",
         "a": "Non. Jésus n’a jamais contraint ni humilié ceux qui venaient fatigués ; Il les a accueillis avec vérité et repos (Matthieu 11:28). God Got You n’exige ni nom, ni e-mail, ni mot de passe pour écrire, et parle un langage honnête, moderne et sans lourdeur religieuse. L’espace est ouvert aux croyants convaincus comme à ceux qui sont épuisés ou en doute."
       },
       {
@@ -141,7 +131,7 @@
       {
         "id": "faq-freedom-pact",
         "q": "Qu’est-ce que le « Pacte de Liberté » et quels parcours de 21 jours propose-t-il ?",
-        "verse": "Galates 5:1",
+        "verse": "Galates 5:1: ce passage éclaire « Qu’est-ce que le « Pacte de Liberté » et quels parcours de 21 jours propose-t-il ? » en ancrant le cœur dans l’Écriture, le discernement spirituel et la grâce en Christ.",
         "a": "Les combats d’aujourd’hui ont changé d’écran, mais enchaînent toujours le cœur (Galates 5:1). Le Pacte de Liberté propose 11 parcours guidés de 21 jours, discrets et sans honte, sur quatre axes : Pureté et Foyer (pureté visuelle et sexuelle, loyauté du cœur, mariage et foyer, post-partum et parentalité), Chaînes et Échappatoires (jeux d’argent, alcool et substances, achats compulsifs, bruit numérique), Identité et Corps (harcèlement, image corporelle) et Paix et Maîtrise (anxiété et lâcher-prise)."
       },
       {
@@ -171,7 +161,7 @@
       {
         "id": "faq-crisis-support",
         "q": "Que faire si je traverse une crise émotionnelle grave ou des pensées d’automutilation ?",
-        "verse": "Psaume 34:18",
+        "verse": "Psaume 34:18: ce passage éclaire « Que faire si je traverse une crise émotionnelle grave ou des pensées d’automutilation ? » en ancrant le cœur dans l’Écriture, le discernement spirituel et la grâce en Christ.",
         "a": "Votre vie a une valeur immense aux yeux de Dieu (Psaume 34:18), et prendre soin de votre santé relève aussi de la sagesse. God Got You est un accompagnement spirituel et dévotionnel, pas un service médical ni d’urgence psychiatrique. Si vous êtes en danger immédiat ou en crise aiguë, consultez un professionnel de santé dès aujourd’hui, parlez à votre pasteur ou vos proches et appelez les urgences."
       },
       {
@@ -213,7 +203,7 @@
       {
         "id": "faq-why-paid",
         "q": "Pourquoi existe-t-il une formule payante si la Parole de Dieu est gratuite ?",
-        "verse": "Ésaïe 55:1",
+        "verse": "Ésaïe 55:1: ce passage éclaire « Pourquoi existe-t-il une formule payante si la Parole de Dieu est gratuite ? » en ancrant le cœur dans l’Écriture, le discernement spirituel et la grâce en Christ.",
         "a": "La Parole de Dieu est et restera toujours gratuite, comme l’eau vive (Ésaïe 55:1). Ce que Refuge PRO finance, ce n’est pas le message biblique, mais l’infrastructure technologique permettant à ce refuge d’exister 24h/24 sans envahir votre écran de publicités ni vendre vos données : serveurs, sécurité, ingénierie logicielle, développement continu et coûts réels de traitement IA. L’Écriture elle-même enseigne que toute œuvre digne demande un soutien et que « l’ouvrier mérite son salaire » (1 Timothée 5:18 · Luc 10:7). C’est pourquoi nous gardons un accès gratuit chaque semaine, la Semaine 1 ouverte sur chaque parcours et des Bourses de Grâce afin que personne ne soit exclu faute de moyens."
       },
       {

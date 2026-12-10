@@ -391,7 +391,7 @@ export default function App() {
               href={targetAppUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-2xl bg-[#2D4523] hover:bg-[#1F3018] text-white text-sm sm:text-base font-serif-display font-bold tracking-wider uppercase shadow-xl hover:shadow-2xl transition-all cursor-pointer hover:scale-[1.01]"
+              className="w-full sm:w-auto max-w-full min-w-0 inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-2xl bg-[#2D4523] hover:bg-[#1F3018] text-white text-sm sm:text-base font-serif-display font-bold tracking-wider uppercase shadow-xl hover:shadow-2xl transition-all cursor-pointer hover:scale-[1.01]"
             >
               <span>{tKey('hero.primaryCta')}</span>
               <ArrowRight className="w-4 h-4 text-[#D4B373]" />
@@ -399,7 +399,7 @@ export default function App() {
 
             <a 
               href="#pilares"
-              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-4 rounded-2xl bg-white hover:bg-[#F5F2EB] border border-[#E2DDD5] text-[#2C3E50] text-sm font-semibold tracking-wide transition-all shadow-xs cursor-pointer"
+              className="w-full sm:w-auto max-w-full min-w-0 inline-flex items-center justify-center gap-2 px-6 py-4 rounded-2xl bg-white hover:bg-[#F5F2EB] border border-[#E2DDD5] text-[#2C3E50] text-sm font-semibold tracking-wide transition-all shadow-xs cursor-pointer"
             >
               <span>{tKey('hero.secondaryCta')}</span>
               <ChevronRight className="w-4 h-4 text-[#5E7153]" />
@@ -835,66 +835,6 @@ export default function App() {
       </section>
 
       {/* 3.5 MATICES LITÚRGICOS PARA COMPARTIR */}
-      <section className="py-14 sm:py-20 bg-[#FAF8F5] px-4 sm:px-6">
-        <div className="max-w-5xl mx-auto space-y-10 text-center">
-          <div className="space-y-3 max-w-2xl mx-auto">
-            <span className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#8C6D4F] font-serif-display">
-              {tKey('gallery.badge')}
-            </span>
-            <h2 className="text-2xl sm:text-3xl font-serif-display font-bold text-[#1A1A1A]">
-              {tKey('gallery.title')}
-            </h2>
-            <p className="text-sm text-[#64748B] font-serif-bible italic">
-              {tKey('gallery.subtitle')}
-            </p>
-          </div>
-
-          <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 sm:gap-5">
-            <div className="rounded-2xl overflow-hidden border border-[#E8E1D5] bg-white shadow-xs group hover:shadow-md transition-all">
-              <div className="aspect-[9/13] bg-cover bg-center transition-transform duration-500 group-hover:scale-[1.02]" style={{ backgroundImage: "url('/story-bg-free-light.png')" }} />
-              <div className="p-3 text-center">
-                <span className="text-xs font-serif-display font-bold text-[#1A1A1A] block">
-                  {tKey('gallery.linenTitle')}
-                </span>
-                <span className="text-[10px] text-[#5E7153] font-semibold">
-                  {tKey('gallery.linenTag')}
-                </span>
-              </div>
-            </div>
-
-            <div className="rounded-2xl overflow-hidden border border-[#ECD9C6] bg-white shadow-xs group hover:shadow-md transition-all ring-1 ring-[#D4B373]/30">
-              <div className="aspect-[9/13] bg-cover bg-center transition-transform duration-500 group-hover:scale-[1.02]" style={{ backgroundImage: "url('/story-bg-pergamino.png')" }} />
-              <div className="p-3 text-center">
-                <span className="text-xs font-serif-display font-bold text-[#1A1A1A] block">
-                  {tKey('gallery.parchmentTitle')}
-                </span>
-                <span className="text-[10px] text-[#8C6D28] font-bold">Refugio PRO</span>
-              </div>
-            </div>
-
-            <div className="rounded-2xl overflow-hidden border border-[#2D4523]/30 bg-white shadow-xs group hover:shadow-md transition-all ring-1 ring-[#2D4523]/30">
-              <div className="aspect-[9/13] bg-cover bg-center transition-transform duration-500 group-hover:scale-[1.02]" style={{ backgroundImage: "url('/story-bg-olivo.png')" }} />
-              <div className="p-3 text-center">
-                <span className="text-xs font-serif-display font-bold text-[#1A1A1A] block">
-                  {tKey('gallery.oliveTitle')}
-                </span>
-                <span className="text-[10px] text-[#8C6D28] font-bold">Refugio PRO</span>
-              </div>
-            </div>
-
-            <div className="rounded-2xl overflow-hidden border border-black/40 bg-white shadow-xs group hover:shadow-md transition-all ring-1 ring-[#D4B373]/40">
-              <div className="aspect-[9/13] bg-cover bg-center transition-transform duration-500 group-hover:scale-[1.02]" style={{ backgroundImage: "url('/story-bg-oro-ceniza.png')" }} />
-              <div className="p-3 text-center">
-                <span className="text-xs font-serif-display font-bold text-[#1A1A1A] block">
-                  {tKey('gallery.goldTitle')}
-                </span>
-                <span className="text-[10px] text-[#8C6D28] font-bold">Refugio PRO</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
       {/* 4. DEFENSA INSTITUCIONAL Y DOCTRINAL (FAQS) */}
       <section id="faq" className="py-16 sm:py-24 px-4 sm:px-6 bg-white border-t border-[#EAE5DC]">
         <div className="max-w-4xl mx-auto space-y-12">
