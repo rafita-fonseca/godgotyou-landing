@@ -13,11 +13,7 @@ import {
   Mail,
   Award,
   Scroll,
-  Share2,
-  Send,
-  HelpCircle,
-  Users,
-  Compass
+  HelpCircle
 } from 'lucide-react';
 import { useTranslation } from './context/LanguageContext';
 import { LanguageSwitcher } from './components/LanguageSwitcher';
@@ -666,40 +662,27 @@ export default function App() {
                   </ul>
                 </div>
 
-                {/* Tarjeta Vista Previa Modo Nocturno Discreto */}
-                <div className="rounded-3xl p-6 bg-[#121619] border-2 border-[#D4B373]/40 text-[#F0EBE1] shadow-2xl max-w-sm mx-auto space-y-5 text-left">
-                  <div className="flex items-center justify-between border-b border-white/10 pb-3.5">
-                    <div className="flex items-center gap-2">
-                      <Compass className="w-4 h-4 text-[#D4B373]" />
-                      <span className="text-[10px] font-bold uppercase tracking-widest text-[#D4B373]">
-                        {pillars.libertad.cardHeader}
-                      </span>
-                    </div>
-                    <Lock className="w-4 h-4 text-emerald-400" />
-                  </div>
-
-                  <div className="space-y-1">
-                    <span className="text-[11px] font-mono text-[#D4B373] block">
-                      {pillars.libertad.cardAlias}
+                {/* Lienzo Pergamino Sacro */}
+                <div
+                  className="relative rounded-2xl overflow-hidden border border-[#E2DDD5] shadow-lg max-w-xs mx-auto aspect-[9/16] flex flex-col justify-center px-7 py-16 bg-cover bg-center"
+                  style={{ backgroundImage: "url('/story-bg-pergamino.png')" }}
+                >
+                  <div className="my-auto text-center space-y-3 bg-[#FAF8F5]/85 backdrop-blur-[1px] rounded-2xl p-5 border border-[#E8E1D5]/80">
+                    <span className="text-[10px] uppercase tracking-widest text-[#8C6D4F] font-serif-display block font-bold">
+                      ✦ {pillars.libertad.tab} ✦
                     </span>
-                    <div className="w-full h-1.5 rounded-full bg-white/10 overflow-hidden">
-                      <div className="w-[93%] h-full bg-emerald-500 rounded-full" />
-                    </div>
+                    <p className="font-serif-bible italic text-xs sm:text-sm text-[#2C3E50] leading-relaxed">
+                      {pillars.libertad.cardQuote}
+                    </p>
+                    <a
+                      href={targetAppUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center justify-center gap-1.5 mt-2 py-2 px-3.5 rounded-xl bg-[#2D4523] text-white font-bold text-[11px] hover:bg-[#1F3018] transition"
+                    >
+                      <span>{pillars.libertad.cardBtn}</span>
+                    </a>
                   </div>
-
-                  <p className="font-serif-bible italic text-xs sm:text-sm text-[#E3DDD3] leading-relaxed bg-white/5 p-4 rounded-2xl border border-white/10">
-                    {pillars.libertad.cardQuote}
-                  </p>
-
-                  <a
-                    href={targetAppUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="w-full py-3 px-4 rounded-xl bg-[#D4B373] text-[#0E1113] font-bold text-xs flex items-center justify-center gap-2 hover:opacity-95 transition"
-                  >
-                    <Users className="w-3.5 h-3.5" />
-                    <span>{pillars.libertad.cardBtn}</span>
-                  </a>
                 </div>
               </div>
             )}
@@ -726,31 +709,32 @@ export default function App() {
                   <p className="text-sm text-[#4A5568] leading-relaxed">
                     {pillars.intercesion.desc}
                   </p>
-                  <div className="space-y-3 pt-1">
-                    <div className="p-3.5 rounded-2xl bg-white border border-[#E8E1D5] flex items-start gap-3">
-                      <Send className="w-4 h-4 text-[#2D4523] shrink-0 mt-0.5" />
-                      <div>
-                        <strong className="text-xs font-serif-display font-bold text-[#1A1A1A] block">
-                          {pillars.intercesion.c1Title}
-                        </strong>
-                        <p className="text-[11px] text-[#64748B] leading-relaxed">
-                          {pillars.intercesion.c1Desc}
-                        </p>
-                      </div>
-                    </div>
-
-                    <div className="p-3.5 rounded-2xl bg-white border border-[#E8E1D5] flex items-start gap-3">
-                      <Share2 className="w-4 h-4 text-[#D4B373] shrink-0 mt-0.5" />
-                      <div>
-                        <strong className="text-xs font-serif-display font-bold text-[#1A1A1A] block">
-                          {pillars.intercesion.c2Title}
-                        </strong>
-                        <p className="text-[11px] text-[#64748B] leading-relaxed">
-                          {pillars.intercesion.c2Desc}
-                        </p>
-                      </div>
-                    </div>
-                  </div>
+                  <ul className="space-y-2.5 text-xs sm:text-sm text-[#2C3E50]">
+                    {[
+                      {
+                        t: (pillars.intercesion as Record<string, string>).f1Title ?? pillars.intercesion.c1Title,
+                        d: (pillars.intercesion as Record<string, string>).f1Desc ?? pillars.intercesion.c1Desc,
+                      },
+                      {
+                        t: (pillars.intercesion as Record<string, string>).f2Title ?? pillars.intercesion.c2Title,
+                        d: (pillars.intercesion as Record<string, string>).f2Desc ?? pillars.intercesion.c2Desc,
+                      },
+                      {
+                        t: (pillars.intercesion as Record<string, string>).f3Title,
+                        d: (pillars.intercesion as Record<string, string>).f3Desc,
+                      },
+                    ]
+                      .filter((item) => item.t || item.d)
+                      .map((item, idx) => (
+                        <li key={idx} className="flex items-start gap-2">
+                          <CheckCircle2 className="w-4 h-4 text-[#5E7153] shrink-0 mt-0.5" />
+                          <span>
+                            {item.t && <strong>{item.t} </strong>}
+                            {item.d}
+                          </span>
+                        </li>
+                      ))}
+                  </ul>
                 </div>
 
                 {/* Lienzo Oro y Ceniza */}
@@ -873,9 +857,6 @@ export default function App() {
 
                   {isOpen && (
                     <div className="px-5 pb-5 pt-1 space-y-3 text-xs sm:text-sm text-[#4A5568] border-t border-[#EAE5DC]/60 animate-in fade-in duration-200">
-                      <div className="p-3 rounded-xl bg-white border border-[#E8E1D5] text-[#2D4523] font-serif-bible italic text-xs">
-                        <strong>{tKey('faq.foundationLabel')}</strong> {faq.verse}
-                      </div>
                       <p className="leading-relaxed">
                         {faq.a}
                       </p>
