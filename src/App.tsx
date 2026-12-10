@@ -329,7 +329,7 @@ export default function App() {
       <SeoHead />
 
       {/* 1. NAVEGACIÓN SUPERIOR */}
-      <header className="sticky top-0 z-40 bg-[#FAF8F5]/95 backdrop-blur-md border-b border-[#EAE5DC]">
+      <header className="sticky top-0 z-40 w-full max-w-full overflow-x-hidden bg-[#FAF8F5]/95 backdrop-blur-sm border-b border-[#EAE5DC]">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 h-16 sm:h-20 flex items-center justify-between gap-2">
           <a href="#" className="flex items-center gap-2.5 sm:gap-3 group shrink-0">
             <img 
@@ -347,7 +347,7 @@ export default function App() {
             </div>
           </a>
 
-          <div className="flex items-center gap-2 sm:gap-3">
+          <div className="flex items-center gap-1.5 sm:gap-3 min-w-0 shrink-0">
             <LanguageSwitcher />
 
             <a 

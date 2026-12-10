@@ -5,7 +5,7 @@
   },
   "nav": {
     "tagline": "Respira. Suelta la carga. Dios cuida de ti.",
-    "cta": "Abrir Santuario"
+    "cta": "Abrir espacio"
   },
   "hero": {
     "badge": "2 Corintios 10:5 · Lleva Cautivo el Pensamiento",
@@ -217,6 +217,11 @@
         "q": "¿Cómo restauro mi acceso PRO si cambio de celular o abro en el computador?",
         "verse": "2 Corintios 10:5 · «Llevando cativo todo pensamento a la obediencia a Cristo»",
         "a": "Como no usamos cuentas con contraseña para proteger tu privacidad, solo abre Planes en el nuevo navegador o dispositivo, toca Restaurar acceso PRO e ingresa el correo asociado a tu suscripción en Paddle, pase canjeado o Beca de Gracia (guardado de forma aislada en nuestra base de datos de accesos) para activarlo al instante."
+      },
+      {
+        "id": "stores-web-cost",
+        "q": "¿Por qué God Got You no está en la App Store ni en Google Play?",
+        "a": "Elegimos abrir el acceso directamente desde el navegador en web y móvil para no trasladarte los costos fijos anuales de tiendas, las comisiones por cada movimiento ni los cuellos de botella de publicación. Así la aplicación llega más rápido, se actualiza al instante y mantiene una propuesta transparente y accesible sin encarecer tu caminar —recordando el espíritu de 1 Corintios 9:18 de ofrecer la gracia sin cargas innecesarias."
       }
     ]
   },

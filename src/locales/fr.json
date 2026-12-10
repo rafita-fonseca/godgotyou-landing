@@ -1,11 +1,11 @@
 {
   "seo": {
     "title": "God Got You — Une paix biblique pour votre esprit",
-    "description": "Un sanctuaire intime pour déposer vos fardeaux, apaiser les tourments intérieurs et recevoir des promesses d'espérance vivantes."
+    "description": "Un espace intime pour déposer vos fardeaux, apaiser les tourments intérieurs et recevoir des promesses d'espérance vivantes."
   },
   "nav": {
     "tagline": "Respirez. Déposez votre fardeau. Dieu veille sur vous.",
-    "cta": "Ouvrir le Sanctuaire"
+    "cta": "Ouvrir l’espace"
   },
   "hero": {
     "badge": "2 Corinthiens 10:5 · Captiver toute pensée sous la Grâce",
@@ -33,7 +33,7 @@
     "verseScripture": "«Amenant toute pensée captive à l'obéissance du Christ»"
   },
   "paths": {
-    "badge": "Un Sanctuaire de Secours Opportun",
+    "badge": "Un espace de Secours Opportun",
     "title": "Trois voies pour trouver refuge dans les Écritures",
     "subtitle": "Pour votre recueillement personnel, pour intercéder envers ceux que vous aimez, et pour pacifier les tensions du foyer.",
     "tab1": "1. Pour mon âme",
@@ -217,13 +217,18 @@
         "q": "Comment restaurer mon accès PRO si je change de téléphone ou j’ouvre sur ordinateur ?",
         "verse": "2 Corinthiens 10:5 · « Amenant toute pensée captive à l’obéissance au Christ »",
         "a": "Comme nous n’utilisons pas de comptes à mot de passe pour protéger votre confidentialité, ouvrez simplement Formules sur le nouveau navigateur ou appareil, touchez Restaurer l’accès PRO et saisissez l’e-mail lié à votre abonnement Paddle, pass activé ou Bourse de Grâce (conservé uniquement dans notre base d’accès) pour l’activer immédiatement."
+      },
+      {
+        "id": "stores-web-cost",
+        "q": "Pourquoi God Got You n’est-il pas sur l’App Store ni sur Google Play ?",
+        "a": "Nous avons privilégié l’accès direct par navigateur sur mobile et ordinateur afin de ne pas répercuter des frais annuels de boutique, des commissions ou des délais de validation. Les mises à jour sont ainsi immédiates et l’accès reste simple, juste et léger — dans l’esprit de 1 Corinthiens 9:18 pour offrir sans alourdir."
       }
     ]
   },
   "finalCta": {
     "title": "Reposez votre cœur sur la vérité inaltérable",
     "subtitle": "Accessible instantanément sur votre navigateur, iPhone ou Android sans obligation de téléchargement sur les stores.",
-    "button": "Entrer dans le Sanctuaire Maintenant"
+    "button": "Entrer dans cet espace Maintenant"
   },
   "footer": {
     "verse": "«Ta parole est une lampe à mes pieds, et une lumière sur mon sentier.» — Psaume 119:105",

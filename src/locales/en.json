@@ -5,7 +5,7 @@
   },
   "nav": {
     "tagline": "Breathe. Let go of the burden. God cares for you.",
-    "cta": "Open Sanctuary"
+    "cta": "Open Space"
   },
   "hero": {
     "badge": "2 Corinthians 10:5 · Captive Thoughts Under Grace",
@@ -25,7 +25,7 @@
     "heartWordDesc": "When circumstance threatens to overwhelm you, remember that your shelter does not rest on human strength. Rest knowing His faithfulness surrounds you as a shield."
   },
   "manifesto": {
-    "badge": "A Sanctuary for Your Spirit",
+    "badge": "A space for Your Spirit",
     "title": "Your soul does not need more noise.",
     "titleEnd": "It needs the truth that quiets anxiety.",
     "textAfterDropCap": "very day we face endless demands, doubts, and digital noise that rob us of inner quiet. God Got You was created as a peaceful altar: an intimate, confidential setting where you can express your honest feelings without judgment, allowing the comfort of Scripture to renew your perspective daily.",
@@ -217,13 +217,18 @@
         "q": "How do I restore my PRO access if I switch phones or open on a computer?",
         "verse": "2 Corinthians 10:5 · “Taking every thought captive to make it obedient to Christ”",
         "a": "Because we do not use password accounts to protect your privacy, simply open Plans on the new browser or device, tap Restore PRO Access, and enter the email linked to your Paddle subscription, redeemed pass, or Grace Scholarship (stored solely in our access database) to activate it immediately."
+      },
+      {
+        "id": "stores-web-cost",
+        "q": "Why isn’t God Got You on the App Store or Google Play?",
+        "a": "We chose direct browser access across mobile and desktop so we do not pass annual store fees, transaction cuts, or slow review delays on to you. That keeps updates instant and keeps access clear, fair, and uncluttered — echoing the spirit of 1 Corinthians 9:18 to share grace freely without adding heavy burdens."
       }
     ]
   },
   "finalCta": {
     "title": "Rest your heart in the truth that never changes",
     "subtitle": "Available immediately on your browser, iPhone, or Android without mandatory app store downloads.",
-    "button": "Enter the Sanctuary Now"
+    "button": "Enter this space Now"
   },
   "footer": {
     "verse": "«Your word is a lamp to my feet and a light to my path.» — Psalm 119:105",

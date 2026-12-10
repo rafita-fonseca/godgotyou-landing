@@ -5,7 +5,7 @@
   },
   "nav": {
     "tagline": "Respire. Solte o fardo. Deus cuida de você.",
-    "cta": "Abrir Santuário"
+    "cta": "Abrir espaço"
   },
   "hero": {
     "badge": "2 Coríntios 10:5 · Cativando todo pensamento sob a Graça",
@@ -217,13 +217,18 @@
         "q": "Como restauro meu acesso PRO se trocar de celular ou abrir no computador?",
         "verse": "2 Coríntios 10:5 · «Levando cativo todo pensamento à obediência a Cristo»",
         "a": "Como não usamos contas com senha para proteger sua privacidade, basta abrir Planos no novo navegador ou aparelho, tocar em Restaurar acesso PRO e informar o e-mail vinculado à sua assinatura Paddle, passe resgatado ou Bolsa de Graça (salvo apenas na nossa base de acessos) para ativar na hora."
+      },
+      {
+        "id": "stores-web-cost",
+        "q": "Por que o God Got You não está na App Store nem no Google Play?",
+        "a": "Escolhemos o acesso direto pelo navegador no celular e no computador para não repassar taxas anuais de loja, comissões por transação nem entraves de aprovação. Assim as atualizações chegam na hora e o acesso continua claro, leve e acessível — no espírito de 1 Coríntios 9:18 de servir com liberdade sem pesar o bolso."
       }
     ]
   },
   "finalCta": {
     "title": "Descanse o coração na verdade que não muda",
     "subtitle": "Disponível imediatamente no seu navegador, iPhone ou Android sem downloads obrigatórios em lojas de aplicativos.",
-    "button": "Entrar no Santuário Agora"
+    "button": "Entrar neste espaço Agora"
   },
   "footer": {
     "verse": "«Lâmpada para os meus pés é a tua palavra, e luz para o meu caminho.» — Salmos 119:105",
