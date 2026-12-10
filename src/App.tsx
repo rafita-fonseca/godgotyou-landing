@@ -21,6 +21,7 @@ import {
 } from 'lucide-react';
 import { useTranslation } from './context/LanguageContext';
 import { LanguageSwitcher } from './components/LanguageSwitcher';
+import { PhonePreviewMockup } from './components/PhonePreviewMockup';
 import { AudioPlayer } from './components/AudioPlayer';
 import { LegalModal } from './components/LegalModal';
 import { SeoHead } from './components/SeoHead';
@@ -294,54 +295,10 @@ const PILLARS_SPIRITUAL_COPY = {
 };
 
 const EXTRA_FREEDOM_FAQS: Record<'es' | 'en' | 'pt' | 'fr', FaqItem[]> = {
-  es: [
-    {
-      q: '¿Qué es «Pacto de Libertad» y cómo se organizan sus 17 rutas de 21 días?',
-      verse: '1 Corintios 10:13 · Gálatas 5:1 — «A libertad nos libertó Cristo; estad, pues, firmes»',
-      a: 'Es el espacio discreto y libre de culpa de God Got You para caminar rutas guiadas de 21 días en 5 categorías equilibradas: Pureza e Integridad, Hogar y Familia (incluyendo Postparto para madre, padre y alianza, y Crianza), Cadenas y Escapes, Identidad y Duelo, y Paz y Dominio Interior. Combina protocolo inmediato de 3 pasos, oración, ayuno práctico y preguntas de espejo.',
-    },
-    {
-      q: '¿Cómo funciona el Aliado de Pacto (1 a 1) sin vigilancia invasiva?',
-      verse: 'Gálatas 6:2 · Eclesiastés 4:9-10 — «Dos son mejores que uno... si caen, el uno levanta al otro»',
-      a: 'A diferencia de apps que toman capturas de pantalla o espían el dispositivo, God Got You se basa en la gracia y la confianza: vinculas a una persona de confianza mediante alias y código temporal, sin exponer tus notas privadas, con opción de pedir oración silenciosa y desvincular cuando lo necesites.',
-    },
-  ],
-  en: [
-    {
-      q: 'What is «Freedom Pact» and how are its 17 21-day routes organized?',
-      verse: '1 Corinthians 10:13 · Galatians 5:1 — “It is for freedom that Christ has set us free”',
-      a: 'It is God Got You’s discreet, shame-free space for 21-day guided routes across 5 balanced categories: Purity & Integrity, Home & Family (including Postpartum for mother, father, and covenant, plus Parenting), Chains & Escapes, Identity & Grief, and Peace & Self-Control. It pairs a 3-step immediate protocol with prayer, practical fasts, and reflection prompts.',
-    },
-    {
-      q: 'How does the 1-on-1 Pact Ally work without invasive surveillance?',
-      verse: 'Galatians 6:2 · Ecclesiastes 4:9-10 — “Two are better than one... if either falls, one can help the other up”',
-      a: 'Unlike apps that capture screenshots or monitor your screen, God Got You is built on trust and grace: you link a trusted person using aliases and a temporary invite code without exposing private notes, send quiet prayer requests when needed, and unlink anytime.',
-    },
-  ],
-  pt: [
-    {
-      q: 'O que é o «Pacto de Liberdade» e como suas 17 trilhas de 21 dias são organizadas?',
-      verse: '1 Coríntios 10:13 · Gálatas 5:1 — «Foi para a liberdade que Cristo nos libertou»',
-      a: 'É o espaço discreto e livre de culpa do God Got You para trilhas guiadas de 21 dias em 5 categorias equilibradas: Pureza e Integridade, Lar e Família (incluindo Pós-Parto para mãe, pai e aliança, e Criação), Cadeias e Escapes, Identidade e Luto, e Paz e Domínio Interior. Une protocolo imediato de 3 passos, oração e reflexão.',
-    },
-    {
-      q: 'Como funciona o Aliado de Pacto (1 a 1) sem vigilância invasiva?',
-      verse: 'Gálatas 6:2 · Eclesiastes 4:9-10 — «Melhor são dois do que um... se um cair, o outro levanta»',
-      a: 'Ao contrário de apps que tiram prints da tela ou monitoram o aparelho, o God Got You parte da graça e da confiança: você conecta alguém de confiança por apelido e código temporário sem expor notas privadas, pede oração silenciosa e pode desvincular quando quiser.',
-    },
-  ],
-  fr: [
-    {
-      q: 'Qu’est-ce que le « Pacte de Liberté » et comment ses 17 parcours de 21 jours sont-ils structurés ?',
-      verse: '1 Corinthiens 10:13 · Galates 5:1 — « C’est pour la liberté que Christ nous a affranchis »',
-      a: 'C’est l’espace discret et sans culpabilité de God Got You pour suivre des parcours de 21 jours répartis en 5 catégories équilibrées : Pureté et Intégrité, Foyer et Famille (dont Post-Partum pour mère, père et alliance, et Parentalité), Chaînes et Échappatoires, Identité et Deuil, et Paix et Maîtrise Intérieure.',
-    },
-    {
-      q: 'Comment fonctionne l’Allié de Pacte (1 à 1) sans surveillance intrusive ?',
-      verse: 'Galates 6:2 · Ecclésiaste 4:9-10 — « Deux valent mieux qu’un... si l’un tombe, l’autre le relève »',
-      a: 'Contrairement aux applications qui prennent des captures d’écran ou surveillent l’appareil, God Got You repose sur la grâce et la confiance : vous reliez un proche via alias et code temporaire sans exposer vos notes privées, demandez une prière discrète et pouvez vous dissocier à tout moment.',
-    },
-  ],
+  es: [],
+  en: [],
+  pt: [],
+  fr: [],
 };
 
 export default function App() {
@@ -367,10 +324,7 @@ export default function App() {
   };
 
   const baseFaqList: FaqItem[] = (t?.faq?.items as FaqItem[]) || [];
-  const faqList: FaqItem[] = [
-    ...EXTRA_FREEDOM_FAQS[safeLocale],
-    ...baseFaqList,
-  ];
+  const faqList: FaqItem[] = baseFaqList.length > 0 ? baseFaqList : EXTRA_FREEDOM_FAQS[safeLocale];
 
   return (
     <div className="min-h-screen bg-[#FAF8F5] text-[#1A1A1A] selection:bg-[#D4B373]/30 selection:text-[#2D4523] flex flex-col justify-between relative font-sans">
@@ -465,8 +419,9 @@ export default function App() {
           </div>
         </div>
 
-        {/* Mockup Editorial de la App */}
-        <div className="max-w-4xl mx-auto mt-12 sm:mt-16 relative">
+        {/* Mockup Editorial de la App + Vista en Celular */}
+        <div className="max-w-5xl mx-auto mt-12 sm:mt-16 relative grid grid-cols-1 lg:grid-cols-12 gap-6 items-center min-w-0">
+          <div className="lg:col-span-7 min-w-0">
           <div className="rounded-3xl p-3 sm:p-5 bg-white border border-[#EAE5DC] shadow-[0_20px_60px_rgba(0,0,0,0.07)] relative overflow-hidden transition-all duration-300 hover:shadow-[0_25px_70px_rgba(45,69,35,0.12)]">
             <div className="rounded-2xl p-6 sm:p-10 border border-[#E8E1D5] bg-[#FAF9F6] text-left space-y-6 relative">
               <div className="flex flex-wrap items-center justify-between gap-3 border-b border-[#EAE5DC] pb-4">
@@ -497,6 +452,10 @@ export default function App() {
                 {tKey('mockup.heartWordDesc')}
               </div>
             </div>
+          </div>
+          </div>
+          <div className="lg:col-span-5 min-w-0">
+            <PhonePreviewMockup locale={safeLocale} targetAppUrl={targetAppUrl} />
           </div>
         </div>
       </section>

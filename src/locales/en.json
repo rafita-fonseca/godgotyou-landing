@@ -109,94 +109,124 @@
     "foundationLabel": "Scriptural anchor:",
     "items": [
       {
-        "q": "Is AI bad or does it replace God?",
-        "verse": "2 Timothy 1:7",
-        "a": "AI is simply a technical tool—it has no soul and never replaces God. Used wisely, it helps organize Scripture, prayer, and daily reflection without taking the place of the Holy Spirit or your conscience."
+        "id": "faq-differentiation",
+        "q": "How does God Got You differ from a traditional devotional app?",
+        "verse": "2 Corinthians 10:5 · “Taking every thought captive to make it obedient to Christ”",
+        "a": "Traditional apps hand everyone the exact same generic reading whether you are celebrating or breaking down at 2:00 AM. God Got You works the other way around: built on 2 Corinthians 10:5 (“taking every thought captive to obey Christ”) as a shelter for immediate relief. You write what you are actually facing—anxiety, insomnia, guilt, anger, or burnout—and receive relevant Scripture, a grounded Word to the Heart, and a calm prayer to anchor your mind today."
       },
       {
-        "q": "Does God Got You replace my local church or pastor?",
-        "verse": "Hebrews 10:24-25",
-        "a": "No. This platform supports your day-to-day walk during the week, yet never replaces in-person fellowship, the sacraments, or pastoral care in a healthy local church."
+        "id": "faq-ai-faith",
+        "q": "Isn’t using artificial intelligence in a faith app wrong, dangerous, or “from the devil”?",
+        "verse": "1 Corinthians 6:12",
+        "a": "Every technological leap in history sparked the exact same fear. When Johannes Gutenberg invented the printing press in the 15th century, many claimed mass-printing Bibles was the devil’s work; the same was said of radio, microphones, digital concordances, and even reading the Bible on a phone. Today, that very smartphone holds many of this generation’s battles: one-click pornography, online gambling, social media bullying, and constant anxiety. Evil never lives in silicon or algorithms, but in human purpose (1 Corinthians 6:12). Here, AI has no spirit, will, or hidden agenda: it works as an orderly tool—like a printing press or notebook—bringing clear biblical truth straight into the pocket where so many battles are fought."
       },
       {
-        "q": "Is this app only for committed Christians or also for seekers?",
-        "verse": "John 3:16",
-        "a": "It is open both to believers seeking steady growth and to anyone looking for peace, meaning, or honest answers without judgment or pressure."
+        "id": "faq-ai-not-god",
+        "q": "Does AI replace God or the Holy Spirit, or claim to “prophesy”?",
+        "verse": "John 14:26",
+        "a": "Never. Only the Holy Spirit convicts, comforts, and guides believers (John 14:26). Artificial intelligence does not pray for you, forgive sins, receive divine revelation, or take God’s place. In God Got You, it operates under strict biblical guardrails: organizing real Scripture and writing grounded encouragement without “magical decrees,” fortune-telling, or replacing God’s voice."
       },
       {
-        "q": "How is postpartum addressed for mother, father, and couple?",
-        "verse": "Ecclesiastes 4:9-10",
-        "a": "The Postpartum route distinguishes the physical and emotional journey of the mother, the steady support of the father, and protecting the marriage covenant when sleep is short."
+        "id": "faq-no-coercion",
+        "q": "Does this app try to force conversion, judge me, or pressure me with guilt?",
+        "verse": "Matthew 11:28",
+        "a": "No. Jesus never forced or shamed the weary who came to Him; He welcomed them with truth and rest (Matthew 11:28). God Got You requires no name, email, or password to write, and speaks in honest, modern language free of heavy religiosity. It is open to committed believers as well as anyone feeling worn out, full of doubts, or looking for quiet relief."
       },
       {
-        "q": "How does the Parenting route help without shouting or guilt?",
-        "verse": "Ephesians 6:4",
-        "a": "It pairs clear, firm boundaries with gentleness, genuine listening, and the humility to ask forgiveness when we fall short at home."
+        "id": "faq-church-community",
+        "q": "Does using God Got You replace going to church or talking with a pastor?",
+        "verse": "2 Corinthians 10:5 · “Taking every thought captive to make it obedient to Christ”",
+        "a": "It never replaces church—it complements it. Hebrews 10:24-25 reminds us that faith matures in real community where people know your name, pray with you face-to-face, and walk beside you. Yet many crises hit on a Tuesday commute or Sunday at 3:00 AM: God Got You is the pocket companion that anchors your mind in Scripture throughout the week."
       },
       {
-        "q": "How does the Grief route walk alongside a recent loss?",
+        "id": "faq-freedom-pact",
+        "q": "What is the “Freedom Pact” and which 21-day routes does it include today?",
+        "verse": "Galatians 5:1",
+        "a": "Today’s battles changed screens, yet they still entangle the heart (Galatians 5:1). The Freedom Pact offers 11 discreet, shame-free 21-day guided routes across four areas: Purity & Home (visual/sexual purity, heart loyalty, marriage & home covenant, and postpartum & parenting), Chains & Escapes (gambling, alcohol & chemical escapes, compulsive spending, and digital noise), Identity & Body (bullying & social pressure, and body image & food), and Peace & Spirit (anxiety & letting go of control)."
+      },
+      {
+        "id": "faq-freedom-21days",
+        "q": "Why do the routes last 21 days and what is included each day?",
+        "verse": "2 Corinthians 10:5 · “Taking every thought captive to make it obedient to Christ”",
+        "a": "Romans 12:2 teaches that transformation happens by renewing the mind, which takes daily consistency rather than a passing emotional spike. Three weeks help break mental ruts and build new rhythms without overwhelm. Each day includes grounded reading, 3 unique Bible verses, key takeaways, 1 concrete action, an optional fast (from screens, gambling, complaining, or self-pressure), prayer, and 3 mirror questions to reach the root."
+      },
+      {
+        "id": "faq-freedom-ally",
+        "q": "How does the 1-on-1 Pact Ally work without invasive surveillance?",
+        "verse": "2 Corinthians 10:5 · “Taking every thought captive to make it obedient to Christ”",
+        "a": "Ecclesiastes 4:9-10 says two are better than one because if either falls the other lifts them up—yet walking together never means spying. There are no screenshots, GPS tracking, or access to your private entries. You link a trusted friend or mentor using aliases and a 24-hour temporary code: nobody reads what you write, and with one tap you can send a quiet prayer notice or unlink anytime."
+      },
+      {
+        "id": "faq-pacto-de-paz",
+        "q": "What is the “Peace Pact” and how does it help in marriage or family conflict?",
+        "verse": "2 Corinthians 10:5 · “Taking every thought captive to make it obedient to Christ”",
+        "a": "Ephesians 4:26 warns us not to let anger open cracks at home. The Peace Pact is a guided space for two people (spouses, parent & child, siblings, or friends) when a conversation hits a wall: each person shares uninterrupted, includes a Grace Pause to cool down, delivers an individual Word to the Heart for each person, peace scriptures, a shared prayer, and a practical 48–72h Micro-Pact."
+      },
+      {
+        "id": "faq-kids-youth",
+        "q": "Can children, teens, and young people use God Got You at home?",
+        "verse": "2 Corinthians 10:5 · “Taking every thought captive to make it obedient to Christ”",
+        "a": "Yes. Today children and teens face social media bullying, anxiety, body comparison, and digital temptations early on their own phones. Proverbs 22:6 invites us to guide their path wisely from youth. God Got You provides a safe environment—with no public chats, no strangers, and no ads—using clear, respectful language that parents can use alongside their kids or recommend with confidence."
+      },
+      {
+        "id": "faq-crisis-support",
+        "q": "What should I do if I am facing a severe emotional crisis or thoughts of self-harm?",
         "verse": "Psalm 34:18",
-        "a": "It honors real sorrow without rushing it or pretending strength, making space for honest lament, grateful memory, and God’s comfort."
+        "a": "Your life holds immense value to God (Psalm 34:18), and caring for your health is wisdom too. God Got You is a spiritual and devotional companion, not a medical or psychiatric emergency service. If you are in immediate danger or acute crisis, seek professional healthcare today, talk with your pastor or family, and contact your country’s emergency crisis hotline."
       },
       {
-        "q": "What happens to my reflections, prayers, and personal data?",
-        "verse": "Proverbs 4:23",
-        "a": "Your inner life deserves respect and discretion: your entries and questions are handled with privacy care and are never sold or exposed publicly."
+        "id": "faq-living-promise",
+        "q": "What is “The Living Promise” and how does it work?",
+        "verse": "2 Corinthians 10:5 · “Taking every thought captive to make it obedient to Christ”",
+        "a": "Before opening social feeds or news that fill your mind with fear, Lamentations 3:22-23 reminds us God’s mercies are new every morning. The Living Promise delivers a verified daily verse, short reflection, and prayer to anchor your morning early, ready to save or share as a visual card."
       },
       {
-        "q": "How do plans and the 14-day refund guarantee work?",
-        "verse": "Proverbs 16:9",
-        "a": "You can review the offer clearly before subscribing and are covered by a 14-day refund policy under the published platform terms."
+        "id": "faq-memorial-stones",
+        "q": "What are “Memorial Stones” and “The Path of Faithfulness”?",
+        "verse": "2 Corinthians 10:5 · “Taking every thought captive to make it obedient to Christ”",
+        "a": "In Joshua 4 and 1 Samuel 7:12, God’s people set up memorial stones so they would never forget how the Lord carried them through a trial. Whenever you experience peace or answered prayer, you can mark that reflection as a victory in your Path of Faithfulness and revisit it on cloudy days."
       },
       {
-        "q": "Does it work in Spanish, English, Portuguese, and French?",
-        "verse": "Revelation 7:9",
-        "a": "Yes, the experience is built in four languages (ES, EN, PT, and FR) to serve individuals and families across different countries and contexts."
+        "id": "faq-intercession-mode",
+        "q": "What is Intercession (“I Prayed This for You”)?",
+        "verse": "2 Corinthians 10:5 · “Taking every thought captive to make it obedient to Christ”",
+        "a": "James 5:16 encourages us to pray for one another. This tool helps you write a prayer and encouraging word focused on a family member, child, or friend going through a hard moment—such as surgery, grief, or an exam—ready to send via WhatsApp or message as a peaceful, clean card."
       },
       {
-        "q": "Can I pause or cancel my subscription whenever I need to?",
-        "verse": "Matthew 11:28-30",
-        "a": "Yes, you stay in control of your subscription from your account or support channel with no hidden lock-ins."
+        "id": "faq-night-vigil",
+        "q": "What is Vigil Mode and why does the screen soften at night?",
+        "verse": "2 Corinthians 10:5 · “Taking every thought captive to make it obedient to Christ”",
+        "a": "In Psalm 63:6, David remembered God during the night watches whenever sleep fled. During evening and night hours, God Got You automatically softens brightness and screen colors to rest your eyes and accompany sleeplessness or late-night prayer without harsh glare."
       },
       {
-        "q": "Does it help during anxiety, insomnia, or racing thoughts?",
-        "verse": "Philippians 4:6-7",
-        "a": "It offers short routes and exercises to slow down mental noise, anchor your focus on biblical promises, and bring burdens to God in prayer."
+        "id": "faq-languages",
+        "q": "Which languages is God Got You available in?",
+        "verse": "2 Corinthians 10:5 · “Taking every thought captive to make it obedient to Christ”",
+        "a": "It is fully available in Spanish, English, Portuguese, and French, adapting the entire interface, reflections, all 11 21-day routes, and shareable cards to your chosen language."
       },
       {
-        "q": "How are anger, resentment, or hardness of heart addressed?",
-        "verse": "James 1:19-20",
-        "a": "It invites you to pause before reacting, identify the real trigger, and practice gentleness and genuine forgiveness."
+        "id": "faq-sharing-privacy",
+        "q": "Are my reflections and notes private? Does anyone read what I write?",
+        "verse": "2 Corinthians 10:5 · “Taking every thought captive to make it obedient to Christ”",
+        "a": "Matthew 6:6 speaks of praying to your Father in secret. That is why we never ask for your real name or password to write: your saved notes, Memorial Stones, and route progress live solely in your browser’s local storage (localStorage). Nobody holds a cloud profile of your personal entries; if you subscribe to PRO, redeem a pass, or receive a scholarship, only your email and pass validity are stored securely (in Supabase and Paddle) so you can restore access on another device."
       },
       {
-        "q": "What if I miss a day or fall behind in my 21-day route?",
-        "verse": "Lamentations 3:22-23",
-        "a": "There is no penalty or punitive reset: grace lets you pick up right where you left off and keep moving with steady consistency."
+        "id": "faq-why-paid",
+        "q": "Why is there a paid plan if God’s Word is free?",
+        "verse": "Isaiah 55:1",
+        "a": "God’s Word is and will always be free, just like living water (Isaiah 55:1). What Refuge PRO sustains is not the biblical message, but the technological infrastructure keeping this refuge online 24/7 without flooding your screen with ads or selling your data: servers, security, software engineering, ongoing development, and real AI processing costs. Scripture itself teaches that every worthy work requires support and “the worker deserves his wages” (1 Timothy 5:18 · Luke 10:7). That is why we maintain genuine weekly free access, open Week 1 across every route, and Grace Scholarships so nobody is left out due to lack of money."
       },
       {
-        "q": "Is this a clinical counseling or medical emergency service?",
-        "verse": "Proverbs 11:14",
-        "a": "It does not replace medical care, psychological therapy, or emergency services; in severe crises or health risks, always seek immediate professional help."
+        "id": "faq-pro-scholarship",
+        "q": "What is included for free, what does Refuge PRO unlock, and how do Grace Scholarships work?",
+        "verse": "2 Corinthians 10:5 · “Taking every thought captive to make it obedient to Christ”",
+        "a": "The free tier includes sign-up-free access to 3 personalized reflections per week, the daily Living Promise, full Week 1 (Days 1–7) across all 11 21-day routes, and nighttime Vigil Mode. Refuge PRO unlocks unlimited reflections, Weeks 2 and 3 (Days 8–21) across every route, 2-person Peace Pact mediation, unlimited Intercession, and larger local archive capacity, backed by a 14-day refund guarantee. In addition, under 2 Corinthians 8:14 (“that your abundance may supply their need”), you can apply for a free Grace Scholarship during financial hardship or sponsor scholarships in Plans to bless others."
       },
       {
-        "q": "How are the Scripture passages chosen for each day?",
-        "verse": "2 Timothy 3:16",
-        "a": "Each day connects a concrete human struggle with relevant Scripture passages to ground faith in real-life situations."
-      },
-      {
-        "q": "Can I use the app on both mobile phone and computer?",
-        "verse": "Colossians 3:17",
-        "a": "Yes, it is a web application designed to adapt smoothly to both mobile phones and desktop screens."
-      },
-      {
-        "q": "How can I contact the God Got You team for questions or support?",
-        "verse": "Proverbs 15:22",
-        "a": "You can reach us through the official contact and support channels listed on the website and inside the platform."
-      },
-      {
-        "q": "Why does God Got You exist as a Maasé S.A.S. project?",
-        "verse": "1 Corinthians 10:31",
-        "a": "It was created to put useful, sober, respectful technology at the service of inner peace, family life, and walking daily with God."
+        "id": "faq-restore-pro",
+        "q": "How do I restore my PRO access if I switch phones or open on a computer?",
+        "verse": "2 Corinthians 10:5 · “Taking every thought captive to make it obedient to Christ”",
+        "a": "Because we do not use password accounts to protect your privacy, simply open Plans on the new browser or device, tap Restore PRO Access, and enter the email linked to your Paddle subscription, redeemed pass, or Grace Scholarship (stored solely in our access database) to activate it immediately."
       }
     ]
   },

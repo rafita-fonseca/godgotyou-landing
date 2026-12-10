@@ -109,94 +109,124 @@
     "foundationLabel": "Fundamento bíblico:",
     "items": [
       {
-        "q": "¿La IA es mala o reemplaza a Dios?",
-        "verse": "2 Timoteo 1:7",
-        "a": "La IA es solo una herramienta técnica: ni tiene alma ni sustituye a Dios. Bien usada, ayuda a ordenar Escritura, oración y reflexión diaria sin tomar el lugar del Espíritu Santo ni de tu conciencia."
+        "id": "faq-differentiation",
+        "q": "¿En qué se diferencia God Got You de una app devocional tradicional?",
+        "verse": "2 Corintios 10:5 · «Llevando cativo todo pensamento a la obediencia a Cristo»",
+        "a": "Las apps tradicionales te entregan una lectura genérica igual para todos, sin importar si hoy celebras o si estás al borde del colapso a las 2:00 a. m. God Got You funciona al revés: está diseñado sobre 2 Corintios 10:5 («llevando cautivo todo pensamiento a la obediencia a Cristo») como un refugio de auxilio inmediato. Escribes lo que realmente enfrentas —ansiedad, insomnio, culpa, rabia o agotamiento— y recibes pasajes bíblicos pertinentes, una Palabra al Corazón aterrizada a esa situación y una oración serena para anclar tu mente hoy."
       },
       {
-        "q": "¿God Got You reemplaza mi iglesia local o mi pastor?",
-        "verse": "Hebreos 10:24-25",
-        "a": "No. Esta plataforma acompaña tu día a día entre semana, pero nunca reemplaza la comunión presencial, los sacramentos o el cuidado pastoral de una iglesia local sana."
+        "id": "faq-ai-faith",
+        "q": "¿Usar inteligencia artificial en una app de fe no es malo, peligroso o «del diablo»?",
+        "verse": "1 Corintios 6:12",
+        "a": "Cada avance tecnológico en la historia despertó exactamente el mismo miedo. Cuando Johannes Gutenberg inventó la imprenta en el siglo XV, muchos dijeron que imprimir Biblias en masa era obra del diablo y profanaba lo sagrado; lo mismo se dijo de la radio, los micrófonos, las concordancias digitales y hasta de leer la Biblia en el celular. Hoy, en ese mismo teléfono viven muchas de las luchas de esta época: pornografía a un clic, apuestas en línea, bullying en redes y ansiedad constante. El mal nunca está en el silicio ni en el algoritmo, sino en el propósito con el que se usa (1 Corintios 6:12). Aquí la IA no tiene espíritu, voluntad ni agenda propia: actúa como una herramienta ordenada —como una imprenta o un cuaderno— para llevar verdad bíblica directa al bolsillo donde hoy se libran tantas batallas."
       },
       {
-        "q": "¿Es una app solo para cristianos convertidos o también para quien busca?",
-        "verse": "Juan 3:16",
-        "a": "Está abierta tanto a creyentes que desean caminar con firmeza como a personas que buscan paz, sentido o respuestas honestas sin juicios ni presión."
+        "id": "faq-ai-not-god",
+        "q": "¿La IA reemplaza a Dios, al Espíritu Santo o pretende «profetizar»?",
+        "verse": "Juan 14:26",
+        "a": "Jamás. Solo el Espíritu Santo convence, consuela y guía al creyente (Juan 14:26). La inteligencia artificial no ora por ti, no perdona pecados, no recibe revelación divina ni ocupa el lugar de Dios. En God Got You opera bajo límites doctrinales estrictos: organiza versículos bíblicos reales y redacta palabras de ánimo basadas en la Escritura, sin «decretos mágicos», sin adivinar el futuro y sin suplantar la voz de Dios."
       },
       {
-        "q": "¿Cómo se aborda el postparto para la madre, el padre y la pareja?",
-        "verse": "Eclesiastés 4:9-10",
-        "a": "La ruta de Postparto distingue el impacto físico y emocional de la madre, el acompañamiento y sostén del padre, y el cuidado de la alianza conyugal cuando el sueño es corto."
+        "id": "faq-no-coercion",
+        "q": "¿Esta app busca convertirme a la fuerza, juzgarme o presionarme con culpa?",
+        "verse": "Mateo 11:28",
+        "a": "No. Jesús nunca obligó ni humilló a quienes se acercaron cansados; los recibió con verdad y descanso (Mateo 11:28). God Got You no exige nombre, correo ni contraseña para escribir, y habla un lenguaje honesto, moderno y libre de religiosidad pesada. Está abierto tanto para creyentes firmes como para quienes están agotados, llenos de dudas o buscando un respiro en silencio."
       },
       {
-        "q": "¿Cómo ayuda la ruta de Crianza sin caer en gritos ni culpa?",
-        "verse": "Efesios 6:4",
-        "a": "Propone límites firmes y claros combinados con mansedumbre, escucha real y humildad para pedir perdón cuando fallamos en casa."
+        "id": "faq-church-community",
+        "q": "¿Usar God Got You reemplaza ir a una iglesia o hablar con un pastor?",
+        "verse": "2 Corintios 10:5 · «Llevando cativo todo pensamento a la obediencia a Cristo»",
+        "a": "Nunca la reemplaza; la complementa. Hebreos 10:24-25 recuerda que la fe madura en comunidad real, donde te conocen por tu nombre, oran contigo cara a cara y caminan a tu lado. Pero muchas crisis ocurren un martes en el tráfico o un domingo a las 3:00 a. m.: God Got You es el auxilio de bolsillo para sostener tu mente en la Palabra entre semana."
       },
       {
-        "q": "¿Cómo acompaña la ruta de Duelo cuando hay una pérdida reciente?",
+        "id": "faq-freedom-pact",
+        "q": "¿Qué es el «Pacto de Libertad» y qué rutas de 21 días incluye hoy?",
+        "verse": "Gálatas 5:1",
+        "a": "Las luchas de hoy cambiaron de pantalla, pero siguen atando el corazón (Gálatas 5:1). El Pacto de Libertad ofrece 11 rutas guiadas de 21 días, discretas y sin vergüenza, en cuatro áreas: Pureza y Hogar (pureza visual y sexual, lealtad del corazón, matrimonio y pacto del hogar, y postparto y crianza), Cadenas y Escapes (apuestas y ludopatía, alcohol y escapes químicos, compras compulsivas y ruido digital), Identidad y Cuerpo (bullying y presión social, e imagen corporal y comida) y Paz y Dominio (ansiedad y soltar el control)."
+      },
+      {
+        "id": "faq-freedom-21days",
+        "q": "¿Por qué las rutas duran 21 días y qué incluye cada día?",
+        "verse": "2 Corintios 10:5 · «Llevando cativo todo pensamento a la obediencia a Cristo»",
+        "a": "Romanos 12:2 enseña que la transformación ocurre renovando la manera de pensar, y eso requiere constancia diaria más que emoción pasajera. Tres semanas permiten cortar inercias mentales y sembrar hábitos nuevos sin abrumarte. Cada día incluye lectura aterrizada, 3 versículos bíblicos únicos, puntos clave, 1 acción concreta, un ayuno opcional (de pantallas, apuestas, quejas o autoexigencia), oración y 3 preguntas espejo para ir a la raíz."
+      },
+      {
+        "id": "faq-freedom-ally",
+        "q": "¿Cómo funciona el Aliado de Pacto (1 a 1) sin vigilancia invasiva?",
+        "verse": "2 Corintios 10:5 · «Llevando cativo todo pensamento a la obediencia a Cristo»",
+        "a": "Eclesiastés 4:9-10 dice que dos valen más que uno porque si uno cae el otro lo levanta —pero acompañar no significa espiar. Aquí no existen capturas de pantalla, rastreo GPS ni acceso a tus notas privadas. Vinculas a un amigo o mentor de confianza con alias y un código temporal de 24 horas: nadie lee lo que escribes, y con un toque puedes enviar un aviso silencioso pidiendo oración o desvincularlo cuando quieras."
+      },
+      {
+        "id": "faq-pacto-de-paz",
+        "q": "¿Qué es el «Pacto de Paz» y cómo ayuda en conflictos de pareja o familia?",
+        "verse": "2 Corintios 10:5 · «Llevando cativo todo pensamento a la obediencia a Cristo»",
+        "a": "Efesios 4:26 advierte que no dejemos que el enojo abra grietas en casa. El Pacto de Paz es un espacio guiado para dos personas (esposos, padres e hijos, hermanos o amigos) cuando una discusión se trabó: cada uno expresa su sentir sin interrupciones, incluye una Pausa de Gracia para enfriar la mente, entrega una Palabra al Corazón individual para cada parte, versículos de paz, oración conjunta y un Micro-Pacto práctico de 48–72 horas."
+      },
+      {
+        "id": "faq-kids-youth",
+        "q": "¿Pueden usar God Got You los niños, adolescentes y jóvenes en casa?",
+        "verse": "2 Corintios 10:5 · «Llevando cativo todo pensamento a la obediencia a Cristo»",
+        "a": "Sí. Hoy los niños y adolescentes enfrentan bullying en redes, ansiedad, comparación estética y tentaciones digitales desde muy temprana edad en su propio teléfono. Proverbios 22:6 invita a orientar su camino desde pequeños con sabiduría. God Got You ofrece un entorno seguro —sin chats públicos, sin desconocidos y sin publicidad— con un lenguaje claro y respetuoso que los padres pueden usar junto a sus hijos o recomendarles con confianza."
+      },
+      {
+        "id": "faq-crisis-support",
+        "q": "¿Qué hago si atravieso una crisis emocional grave o pensamientos de autolesión?",
         "verse": "Salmos 34:18",
-        "a": "Honra el dolor real sin apurarlo ni fingir fortaleza, dando espacio al lamento honesto, a la memoria agradecida y al consuelo de Dios."
+        "a": "Tu vida tiene un valor inmenso para Dios (Salmos 34:18), y cuidar tu salud también es sabiduría. God Got You es un acompañamiento espiritual y devocional, no un servicio médico ni de emergencia psiquiátrica. Si estás en peligro inmediato o atravesando una crisis aguda, busca ayuda profesional de salud hoy mismo, habla con tu pastor o familia y comunícate con las líneas de emergencia de tu país."
       },
       {
-        "q": "¿Qué pasa con mis reflexiones, oraciones y datos personales?",
-        "verse": "Proverbios 4:23",
-        "a": "Tu vida interior merece respeto y discreción: tus registros y consultas se tratan con cuidado de privacidad y nunca se venden ni se exponen públicamente."
+        "id": "faq-living-promise",
+        "q": "¿Qué es «La Promesa Viva» y cómo funciona?",
+        "verse": "2 Corintios 10:5 · «Llevando cativo todo pensamento a la obediencia a Cristo»",
+        "a": "Antes de abrir redes sociales o noticias que cargan la mente de miedo, Lamentaciones 3:22-23 recuerda que la misericordia de Dios es nueva cada mañana. La Promesa Viva te entrega cada día un versículo verificado, una reflexión breve y una oración para anclar tu día desde temprano, lista para guardar o compartir como tarjeta visual."
       },
       {
-        "q": "¿Cómo funcionan los planes y la garantía de reembolso de 14 días?",
-        "verse": "Proverbios 16:9",
-        "a": "Puedes explorar la propuesta con claridad antes de suscribirte y cuentas con política de reembolso de 14 días conforme a los términos publicados en la plataforma."
+        "id": "faq-memorial-stones",
+        "q": "¿Qué son las «Piedras de Memoria» y «El Sendero de Fidelidad»?",
+        "verse": "2 Corintios 10:5 · «Llevando cativo todo pensamento a la obediencia a Cristo»",
+        "a": "En Josué 4 y 1 Samuel 7:12, el pueblo levantaba piedras para no olvidar cómo Dios los había sostenido en medio de una prueba. Cuando recibes paz o ves respuesta a una oración, puedes marcar esa reflexión como victoria para guardarla en tu Sendero de Fidelidad y volver a leerla en los días nublados."
       },
       {
-        "q": "¿Funciona en español, inglés, portugués y francés?",
-        "verse": "Apocalipsis 7:9",
-        "a": "Sí, la experiencia está pensada en cuatro idiomas (ES, EN, PT y FR) para acompañar a personas y familias en distintos países y contextos."
+        "id": "faq-intercession-mode",
+        "q": "¿Qué es la Intercesión («Oré esto por ti»)?",
+        "verse": "2 Corintios 10:5 · «Llevando cativo todo pensamento a la obediencia a Cristo»",
+        "a": "Santiago 5:16 anima a orar unos por otros. Esta herramienta te ayuda a redactar una oración y una palabra de aliento centrada en un familiar, hijo o amigo que atraviesa un momento duro —por ejemplo, una cirugía, duelo o examen— para enviársela por WhatsApp o mensaje como una tarjeta serena y limpia."
       },
       {
-        "q": "¿Puedo pausar o cancelar mi suscripción cuando lo necesite?",
-        "verse": "Mateo 11:28-30",
-        "a": "Sí, tienes control sobre tu suscripción desde tu cuenta o canal de soporte sin ataduras ocultas."
+        "id": "faq-night-vigil",
+        "q": "¿Qué es el Modo Vigilia y por qué cambia la pantalla de noche?",
+        "verse": "2 Corintios 10:5 · «Llevando cativo todo pensamento a la obediencia a Cristo»",
+        "a": "En el Salmo 63:6, David recordaba a Dios en las vigilias de la noche cuando el sueño se iba. Durante el horario nocturno, God Got You atenúa automáticamente el brillo y suaviza los colores de la pantalla para cuidar tus ojos y acompañar el insomnio o la oración de madrugada sin deslumbrarte."
       },
       {
-        "q": "¿Sirve para momentos de ansiedad, insomnio o pensamientos acelerados?",
-        "verse": "Filipenses 4:6-7",
-        "a": "Ofrece rutas y ejercicios breves para bajar el ritmo mental, anclar la atención en promesas bíblicas y entregar cargas en oración."
+        "id": "faq-languages",
+        "q": "¿En qué idiomas está disponible God Got You?",
+        "verse": "2 Corintios 10:5 · «Llevando cativo todo pensamento a la obediencia a Cristo»",
+        "a": "Está disponible íntegramente en Español, Inglés, Portugués y Francés, adaptando toda la interfaz, las reflexiones, las 11 rutas de 21 días y las tarjetas compartibles al idioma que elijas."
       },
       {
-        "q": "¿Cómo se trabaja la ira, el resentimiento o la dureza del corazón?",
-        "verse": "Santiago 1:19-20",
-        "a": "Invita a hacer pausa antes de reaccionar, identificar el detonante real y cultivar mansedumbre y perdón genuino."
+        "id": "faq-sharing-privacy",
+        "q": "¿Mis desahogos y notas son privados? ¿Alguien lee lo que escribo?",
+        "verse": "2 Corintios 10:5 · «Llevando cativo todo pensamento a la obediencia a Cristo»",
+        "a": "Mateo 6:6 habla de orar a tu Padre en lo secreto. Por eso no pedimos tu nombre real ni contraseña para escribir: tus notas guardadas, Piedras de Memoria y progreso de rutas viven únicamente en el almacenamiento local de tu navegador (localStorage). Nadie tiene un perfil con tu historial íntimo en la nube; si adquieres PRO, canjeas un pase o recibes una beca, únicamente se guarda tu correo y la vigencia de tu acceso en nuestra base de datos segura (Supabase y Paddle) para que puedas restaurarlo si cambias de dispositivo."
       },
       {
-        "q": "¿Qué pasa si un día fallo o me atraso en mi ruta de 21 días?",
-        "verse": "Lamentaciones 3:22-23",
-        "a": "No hay castigo ni reinicio punitivo: la gracia permite retomar el día donde quedaste y seguir avanzando con constancia real."
+        "id": "faq-why-paid",
+        "q": "¿Por qué existe un plan de pago si la Palabra de Dios es gratis?",
+        "verse": "Isaías 55:1",
+        "a": "La Palabra de Dios es y siempre será gratuita, igual que el agua viva (Isaías 55:1). Lo que sostiene Refugio PRO no es el mensaje bíblico, sino la infraestructura tecnológica que hace posible que esta herramienta exista 24/7 sin llenarte la pantalla de publicidad ni vender tus datos: servidores, seguridad, ingeniería de software, desarrollo continuo y costos reales de procesamiento de IA. La Escritura misma enseña que toda obra digna requiere sustento y que «el obrero es digno de su salario» (1 Timoteo 5:18 · Lucas 10:7). Por eso mantenemos un acceso gratuito real cada semana, la Semana 1 abierta en todas las rutas y Becas de Gracia para que nadie se quede fuera por falta de dinero."
       },
       {
-        "q": "¿Es una herramienta de consejería clínica o emergencia médica?",
-        "verse": "Proverbios 11:14",
-        "a": "No sustituye atención médica, psicológica ni servicios de emergencia; ante crisis graves o riesgos de salud, siempre busca ayuda profesional inmediata."
+        "id": "faq-pro-scholarship",
+        "q": "¿Qué incluye el acceso gratuito, qué desbloquea Refugio PRO y cómo funcionan las Becas de Gracia?",
+        "verse": "2 Corintios 10:5 · «Llevando cativo todo pensamento a la obediencia a Cristo»",
+        "a": "La versión gratuita incluye sin registro 3 reflexiones personalizadas por semana, La Promesa Viva diaria, la Semana 1 (Días 1–7) completa de las 11 rutas de 21 días y el Modo Vigilia nocturno. Refugio PRO habilita reflexiones ilimitadas, las Semanas 2 y 3 (Días 8–21) de todas las rutas, Pacto de Paz para 2 personas, Intercesión ilimitada y mayor archivo local, con garantía de reembolso de 14 días. Además, bajo 2 Corintios 8:14 («para que la abundancia de ustedes supla la escasez de ellos»), puedes solicitar una Beca de Gracia sin costo si atraviesas dificultad económica, o patrocinar becas en Planes para ayudar a otros."
       },
       {
-        "q": "¿Cómo se eligen los pasajes bíblicos de cada jornada?",
-        "verse": "2 Timoteo 3:16",
-        "a": "Cada jornada conecta el tema humano concreto con pasajes bíblicos relevantes para sostener la fe en situaciones reales de la vida."
-      },
-      {
-        "q": "¿Puedo usar la app en celular y computadora?",
-        "verse": "Colosenses 3:17",
-        "a": "Sí, es una aplicación web diseñada para adaptarse con fluidez tanto a teléfonos móviles como a pantallas de escritorio."
-      },
-      {
-        "q": "¿Cómo puedo contactar al equipo de God Got You si tengo dudas o soporte?",
-        "verse": "Proverbios 15:22",
-        "a": "Puedes escribirnos a través de los canales oficiales de contacto y soporte indicados en el sitio y dentro de la plataforma."
-      },
-      {
-        "q": "¿Por qué God Got You existe como proyecto de Maasé S.A.S.?",
-        "verse": "1 Corintios 10:31",
-        "a": "Nace con el propósito de poner tecnología útil, sobria y respetuosa al servicio de la paz interior, la familia y el caminar diario con Dios."
+        "id": "faq-restore-pro",
+        "q": "¿Cómo restauro mi acceso PRO si cambio de celular o abro en el computador?",
+        "verse": "2 Corintios 10:5 · «Llevando cativo todo pensamento a la obediencia a Cristo»",
+        "a": "Como no usamos cuentas con contraseña para proteger tu privacidad, solo abre Planes en el nuevo navegador o dispositivo, toca Restaurar acceso PRO e ingresa el correo asociado a tu suscripción en Paddle, pase canjeado o Beca de Gracia (guardado de forma aislada en nuestra base de datos de accesos) para activarlo al instante."
       }
     ]
   },
